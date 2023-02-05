@@ -1,5 +1,3 @@
-# Test
-
 * [[Home]]
 * Events
   * [[Ranbats]]

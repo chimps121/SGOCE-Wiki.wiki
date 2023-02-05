@@ -1,4 +1,4 @@
-Authors: chimps121, No Funny Name, SeaJay  
+Authors: chimps121, SeaJay  
 YouTube: https://www.youtube.com/SkullgirlsOceania  
 Twitch: https://www.twitch.tv/skullgirlsoceania  
 Twitter: https://twitter.com/SkullgirlsOCE  

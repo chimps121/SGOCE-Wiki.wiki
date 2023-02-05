@@ -29,7 +29,7 @@ The system we use is only loosely based on the Danisen system used in eg. Japane
 Replays: [Link the replays here in a ZIP, format the replay folder with the following format: VictorName_vs_LoserName_DateOfSet]
 ```
 
-# Weekly matchmaking for Danisen.
+# Weekly matchmaking for Danisen
 
 We use Neffytron to help do weekly matchmaking for Danisen.
 

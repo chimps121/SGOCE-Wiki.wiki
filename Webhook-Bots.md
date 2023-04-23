@@ -6,7 +6,7 @@ Webhook that posts to #yt-and-twitch that notifies about new videos on the SGOCE
 
 ### IFTTT Config
 
-<img src="https://user-images.githubusercontent.com/15304925/233824468-0caf93ce-0db5-478a-b59d-ae5cfbd3e76a.png" width=200>
+<img src="https://user-images.githubusercontent.com/15304925/233824468-0caf93ce-0db5-478a-b59d-ae5cfbd3e76a.png" width=500>
 
 Web request action config:
 

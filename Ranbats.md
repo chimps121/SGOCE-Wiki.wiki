@@ -20,6 +20,46 @@ Like Quickbats, there's often 15-30 minutes of casual games before the bracket.
 * Challonge description: `FT3 all the way through`. 
   * We could work on making the description a bit more detailed/interesting.
 
+## Discord Pings
+
+Posted by Neffytron to #ranbats.
+
+`@OCE Ranbats is on <relative timestamp>! Sign up link: <challonge url>`
+
+Posted at these 4 times (all in NSW time): 
+
+* 9am Monday (4 days before ranbats)
+* 9am on the day
+* 6pm on the day
+* 6:50pm on the day
+
+## Results Posts
+
+Posted manually to #ranbats-results after the bracket.
+
+```
+**YYYY MMMBats Results - <Edition> Edition**
+<Challonge link>
+<YouTube link>
+<Twitter link to top8er>
+```
+
+## YouTube title/description
+
+Title: `Skullgirls OCE YYYY - MMMBats - <Edition> Edition`
+
+Description:
+```
+Bracket: https://challonge.com/sgoceYYYYranbatsMMM
+0:00:00 Casuals
+<List of timestamps>
+
+Twitch: http://twitch.tv/skullgirlsoceania
+Twitter: https://twitter.com/SkullgirlsOCE
+Discord:[https://discord.gg/WKG373f
+VOD archive: https://slowtrainroll.in/
+```
+
 ## Skug Stamper Config
 
 ```

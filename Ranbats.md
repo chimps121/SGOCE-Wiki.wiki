@@ -11,14 +11,15 @@ There are some things that set it apart from Quickbats:
 
 Like Quickbats, there's often 15-30 minutes of casual games before the bracket.
 
-## Conventions
+## Challonge Page
 
-* Title on Challonge: `Skullgirls OCE YYYY - Ranbats MMM`
+* Title: `Skullgirls OCE YYYY - Ranbats MMM`
   * eg. Skullgirls OCE 2023 - Ranbats Apr
-* Challonge url: `https://challonge.com/sgoceYYYYranbatsmmm`
+* URL: `https://challonge.com/sgoceYYYYranbatsmmm`
   * eg. https://challonge.com/sgoce2023ranbatsapr
-* Challonge description: `FT3 all the way through`. 
+* Description: `FT3 all the way through`. 
   * We could work on making the description a bit more detailed/interesting.
+* Almost every other setting default.
 
 ## Discord Pings
 

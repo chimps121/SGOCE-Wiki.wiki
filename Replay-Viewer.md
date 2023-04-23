@@ -1,6 +1,6 @@
-[Automatic Replay Viewer](https://github.com/taylorsussex/AutomaticReplayViewer) is a utility by Taylor that lets you automatically queue up and play a large number of replays in succession. We use it in SGOCE for the Monday Danisen replay stream.
+Automatic Replay Viewer ([🔗GitHub](https://github.com/taylorsussex/AutomaticReplayViewer)) is a utility by Taylor that lets you automatically queue up and play a large number of replays in succession. We use it in SGOCE for the Monday Danisen replay stream.
 
-The README on that page should tell you most of what you need to know.
+The README on the GitHub should tell you most of what you need to know.
 
 ## How to update the pointer
 

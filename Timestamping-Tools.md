@@ -3,7 +3,7 @@
 [Skug Stamper](https://github.com/hugh-braico/skug-stamper) is a utility that parses through Skullgirls vods and does two things:
 
 - prints a list of timestamps for YouTube descriptions
-- writes out a [tunawithbacon-formatted csv file](https://github.com/Servan42/TWB_Parser/blob/master/List_of_CharactersCode_Regions_Versions.md) for importing to [slowtrainroll.in](https://github.com/chimps121/SGOCE-Wiki/wiki/slowtrainroll.in)
+- writes out a [tunawithbacon-formatted csv file](https://github.com/Servan42/TWB_Parser/blob/master/List_of_CharactersCode_Regions_Versions.md) for importing to [[slowtrainroll.in]]
 
 It's most useful for netplay matches because it can parse usernames of the players. See the [github page](https://github.com/hugh-braico/skug-stamper) for more info.
 

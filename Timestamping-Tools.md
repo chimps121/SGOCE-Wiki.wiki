@@ -9,7 +9,7 @@ It's most useful for netplay matches because it can parse usernames of the playe
 
 ## yt-timestamp-to-twb
 
-[yt-timestamp-to-twb](https://github.com/hugh-braico/yt-timestamp-to-twb) is a utility that takes YouTube description timestamps (as well as some extra options) and attempts to convert them to a [tunawithbacon-formatted csv file](https://github.com/Servan42/TWB_Parser/blob/master/List_of_CharactersCode_Regions_Versions.md) for importing to [slowtrainroll.in](https://github.com/chimps121/SGOCE-Wiki/wiki/slowtrainroll.in).
+[yt-timestamp-to-twb](https://github.com/hugh-braico/yt-timestamp-to-twb) is a utility that takes YouTube description timestamps (as well as some extra options) and attempts to convert them to a [tunawithbacon-formatted csv file](https://github.com/Servan42/TWB_Parser/blob/master/List_of_CharactersCode_Regions_Versions.md) for importing to [[slowtrainroll.in]].
 
 It's most useful for importing international offline sets which often already have timestamps of some kind.
 

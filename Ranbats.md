@@ -4,6 +4,42 @@ There are some things that set it apart from Quickbats:
 
 * FT3 all the way through, as opposed to Quickbats' mostly FT2
 * More advertisement on Twitter and other Discord servers
-  * Although we have been dropping the ball on this one lately, at time of writing.
+  * Although we have been dropping the ball on this one lately, ATTOW
 * The winner gets a special role until the next Ranbats with a 🏆 icon
-* We generate a shiny [Top8er](https://www.top8er.com/skullgirls) graphic and post the results on Twitter
+* There's a cool-looking [Top8er](https://www.top8er.com/skullgirls) graphic that gets posted to Twitter. [Example](https://twitter.com/SkullgirlsOCE/status/1641755152112844800)
+  * Drip has been the one making the top8er ATTOW
+
+Like Quickbats, there's often 15-30 minutes of casual games before the bracket.
+
+## Conventions
+
+* Title on Challonge: `Skullgirls OCE YYYY - Ranbats MMM`
+  * eg. Skullgirls OCE 2023 - Ranbats Apr
+* Challonge url: https://challonge.com/sgoceYYYYranbatsmmm 
+  * eg. https://challonge.com/sgoce2023ranbatsapr
+* Challonge description: `FT3 all the way through`. 
+  * We could work on making the description a bit more detailed/interesting.
+
+## Skug Stamper Config
+
+```
+[RANBATS]
+game_x = 0
+game_y = 0
+game_size = 1094
+event = Skullgirls OCE Ranbats
+region = Oceania
+day = Friday
+netplay = 1
+version = Black Dahlia Patch
+
+[RANBATS_1080P]
+game_x = 0
+game_y = 0
+game_size = 1642
+event = Skullgirls OCE Ranbats
+region = Oceania
+day = Friday
+netplay = 1
+version = Black Dahlia Patch
+```

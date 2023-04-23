@@ -23,7 +23,7 @@ They are called "Top 3" sets because anyone involved in them is guaranteed to pl
   * There will be ~40 Quickbats in a year due to 12 of the weeks being replaced with Ranbats.
 * Challonge url: `https://challonge.com/sgoceYYYYquickbatsN`
   * eg. https://challonge.com/sgoce2023quickbats10
-* Challonge description: `FT3 all the way through`. 
+* Challonge description: `FT2, Top 3 FT3.`. 
   * We could work on making the description a bit more detailed/interesting.
 
 ## Discord Pings

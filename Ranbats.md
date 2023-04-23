@@ -44,6 +44,8 @@ Posted manually to #ranbats-results after the bracket.
 <Twitter link to top8er>
 ```
 
+The "edition" is just a joke name that is based on whatever was being talked about in voice chat during the event.
+
 ## YouTube title/description
 
 Title: `Skullgirls OCE YYYY - MMMBats - <Edition> Edition`

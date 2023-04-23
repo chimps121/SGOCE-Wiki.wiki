@@ -2,7 +2,7 @@
 
 This is a collection of documents and possibly files that describe the procedures followed in SGOCE to keep the server events running.
 
-This wiki is a work in progress and sections will be added as we make progress.
+This wiki is still a work in progress.
 
 # Authors:
 

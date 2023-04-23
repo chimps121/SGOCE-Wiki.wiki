@@ -16,15 +16,16 @@ All sets are FT2, except for the following sets which are FT3:
 
 They are called "Top 3" sets because anyone involved in them is guaranteed to place at least Top 3.
 
-## Conventions
+## Challonge Page
 
-* Title on Challonge: `Skullgirls OCE YYYY - Quickbats N` where N is just the Nth Quickbats this year.
+* Title: `Skullgirls OCE YYYY - Quickbats N` where N is just the Nth Quickbats this year.
   * eg. Skullgirls OCE 2023 - Quickbats 10
   * There will be ~40 Quickbats in a year due to 12 of the weeks being replaced with Ranbats.
-* Challonge url: `https://challonge.com/sgoceYYYYquickbatsN`
+* URL: `https://challonge.com/sgoceYYYYquickbatsN`
   * eg. https://challonge.com/sgoce2023quickbats10
-* Challonge description: `FT2, Top 3 FT3.`. 
+* Description: `FT2, Top 3 FT3.`. 
   * We could work on making the description a bit more detailed/interesting.
+* Almost every other setting default.
 
 ## Discord Pings
 

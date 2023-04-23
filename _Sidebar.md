@@ -1,14 +1,14 @@
 * [[Home]]
-* Events
+* **Events**
   * [[Ranbats]]
   * [[Quickbats]]
   * [[Newbbats]]
   * [[Danisen]]
   * [[Offline Events]]
-* Bots and Automation
+* **Bots and Automation**
   * [[Neffytron]]
   * [[Webhook Bots]]
-* Utilities and Tech
+* **Utilities and Tech**
   * [[slowtrainroll.in]]
   * [[Replay Viewer]]
   * [[Replay Importer]]

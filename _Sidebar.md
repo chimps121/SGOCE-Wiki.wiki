@@ -14,4 +14,3 @@
   * [[Replay Importer]]
   * [[Timestamping Tools]]
   * [[Challonge Maker]]
-* [[Backup Plans to Discord]]

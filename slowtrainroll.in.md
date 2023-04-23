@@ -7,7 +7,7 @@ It has:
 - [Some](http://simp.ly/p/3rqrsn) important international majors and events
 - Any set anyone wants to contribute (see "How to contribute" section)
 
-The [GitHub page](https://github.com/hugh-braico/slowtrainroll.in) has more info about its inner workings.
+The [🔗GitHub](https://github.com/hugh-braico/slowtrainroll.in) has more info about its inner workings.
 
 ## How to contribute
 

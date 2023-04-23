@@ -1,6 +1,4 @@
-# Webhook Bots
-
-## Youtube Bot
+## YouTube Bot
 
 Webhook that posts to #yt-and-twitch that notifies about new videos on the SGOCE channel.
 

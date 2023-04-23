@@ -26,6 +26,19 @@ They are called "Top 3" sets because anyone involved in them is guaranteed to pl
 * Challonge description: `FT3 all the way through`. 
   * We could work on making the description a bit more detailed/interesting.
 
+## Discord Pings
+
+Posted by Neffytron to #quickbats.
+
+`@OCE Quickbats is on <relative timestamp>! Sign up link: <challonge url>`
+
+Posted at these 4 times (all in NSW time): 
+
+* 9am Monday (4 days before quickbats)
+* 9am on the day
+* 6pm on the day
+* 6:50pm on the day
+
 ## Skug Stamper Config
 
 ```

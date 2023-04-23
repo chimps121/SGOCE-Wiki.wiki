@@ -39,6 +39,34 @@ Posted at these 4 times (all in NSW time):
 * 6pm on the day
 * 6:50pm on the day
 
+## Results Posts
+
+Posted manually to #ranbats-results after the bracket.
+
+```
+**YYYY Quickbats Results - <Edition> Edition**
+<Challonge link>
+<YouTube link>
+```
+
+The "edition" is just a joke name that is based on whatever was being talked about in voice chat during the event.
+
+## YouTube title/description
+
+Title: `Skullgirls OCE YYYY - Quickbats N - <Edition> Edition`
+
+Description:
+```
+Bracket: https://challonge.com/sgoceYYYYquickbatsN
+0:00:00 Casuals
+<List of timestamps>
+
+Twitch: http://twitch.tv/skullgirlsoceania
+Twitter: https://twitter.com/SkullgirlsOCE
+Discord:[https://discord.gg/WKG373f
+VOD archive: https://slowtrainroll.in/
+```
+
 ## Skug Stamper Config
 
 ```

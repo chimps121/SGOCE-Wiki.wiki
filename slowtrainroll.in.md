@@ -1,4 +1,4 @@
-https://slowtrainroll.in/ is a tunawithbacon-like website that archives sets of Skullgirls.
+https://slowtrainroll.in/ (aka. Slowtrain or STR) is a tunawithbacon-like website that archives sets of Skullgirls.
 
 It has:
 - Every streamed SGOCE event since mid-2019 or so 

@@ -10,7 +10,3 @@ This wiki is a work in progress and sections will be added as we make progress.
 * SeaJay (@SeaJay4444 on Twitter, SeaJay#4444 on Discord).
 
 Contact us if you have any questions that are not answered by the wiki, or if you want to tell Carl he's handsome.
-
-# FAQ
-
-WIP

@@ -1,3 +1,3 @@
-[Skullgirls Replay Importer](https://github.com/hugh-braico/sg-replay-importer) is a utility that basically automates the process of renaming replay files when moving them into your replay folder. It can also import replays that are inside zip files, which makes it extra convenient to import sets shared by other people. We use the utility for the Monday Danisen stream.
+Skullgirls Replay Importer ([🔗GitHub](https://github.com/hugh-braico/sg-replay-importer)) is a utility that basically automates the process of renaming replay files when moving them into your replay folder. It can also import replays that are inside zip files, which makes it extra convenient to import sets shared by other people. We use the utility for the Monday Danisen stream.
 
-The README on that page should tell you what you need to know for downloading/using the utility.
+The README on the GitHub should tell you what you need to know for downloading/using the utility.

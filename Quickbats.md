@@ -63,7 +63,7 @@ Bracket: https://challonge.com/sgoceYYYYquickbatsN
 
 Twitch: http://twitch.tv/skullgirlsoceania
 Twitter: https://twitter.com/SkullgirlsOCE
-Discord:[https://discord.gg/WKG373f
+Discord: https://discord.gg/WKG373f
 VOD archive: https://slowtrainroll.in/
 ```
 

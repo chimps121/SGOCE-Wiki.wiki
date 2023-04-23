@@ -24,7 +24,7 @@ Webhook that posts to #yt-and-twitch but it notifies about livestreams rather th
 
 ### IFTTT Config
 
-![image](https://user-images.githubusercontent.com/15304925/233824402-657f830b-bfe4-4e60-99e1-b42de54c09b0.png)
+<img src="https://user-images.githubusercontent.com/15304925/233824402-657f830b-bfe4-4e60-99e1-b42de54c09b0.png" width=500>
 
 Web request action config:
 
@@ -42,7 +42,7 @@ Webhook that posts to #twitter-tech that notifies about people posting using the
 
 ### IFTTT Config
 
-![image](https://user-images.githubusercontent.com/15304925/233824526-935ffefd-4f4a-4f81-9f29-21327379168e.png)
+<img src="https://user-images.githubusercontent.com/15304925/233824526-935ffefd-4f4a-4f81-9f29-21327379168e.png" width=500>
 
 Web request action config:
 

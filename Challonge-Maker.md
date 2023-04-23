@@ -1,0 +1,1 @@
+[SGOCE Challonge Maker](https://github.com/hugh-braico/sgoce-challonge-maker) is a utility that uses the Challonge API to generate a whole month's worth of Challonge brackets at a time. We use it to generate the brackets for Quickbats/Ranbats/Newbbats each month.

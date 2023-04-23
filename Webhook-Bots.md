@@ -11,10 +11,7 @@ Web request action config:
 * URL: URL of the webhook bot (`https://discordapp.com/api/webhooks/...`)
 * Method: POST
 * Content-Type: application/json
-* Body:
-```
-{ "content":"New SGOCE video: {{Url}}" }
-```
+* Body: `{ "content":"New SGOCE video: {{Url}}" }`
 
 ## Twitch Bot
 
@@ -43,8 +40,5 @@ Web request action config:
 * URL: URL of the webhook bot (`https://discordapp.com/api/webhooks/...`)
 * Method: POST
 * Content-Type: application/json
-* Body:
-```
-{ "content":"{{LinkToTweet}}" }
-```
+* Body: `{ "content":"{{LinkToTweet}}" }`
 

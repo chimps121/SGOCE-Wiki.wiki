@@ -29,4 +29,4 @@ Skullgirls OCE Quickbats,10/02/2023,Oceania,1,Black Dahlia Alpha,No Funny Name,F
 Skullgirls OCE Quickbats,10/02/2023,Oceania,1,Black Dahlia Alpha,folks,PC,FI,N,ComicBookGuy,MF,DB,RF,https://youtu.be/GavbsCpIp7o?t=346
 ```
 
-It's easier to edit these in something like Microsoft Excel rather than in plaintext.
+It's easier to edit these in something like Microsoft Excel rather than in plaintext, since you get a spreadsheet-view of all the values.

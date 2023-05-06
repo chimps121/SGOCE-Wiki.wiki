@@ -16,7 +16,7 @@ OHN was a major run by OzHadou and based in Sydney, but there hasn't been one in
 
 ## Victoria
 
-### Collingwood Club House?? (CCH)
+### Chris's Club House (CCH)
 
 [CCH](https://www.cchfgc.org/) is a Melbourne-based local that runs on the 2nd and 4th Saturday of each month, with BYO setups. Sometimes a bracket gets run as well, but there haven't been any streams or vods from it yet. 
 

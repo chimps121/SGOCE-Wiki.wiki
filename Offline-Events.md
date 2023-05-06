@@ -26,6 +26,8 @@ CCH is discussed in the "Victorian Exclusion Zone" forum topic of the #offline-e
 
 [BAM](https://www.battlearenamelbourne.com.au/) is Oceania's biggest fighting game major, based in Melbourne and run by CouchWarriors. Several people from SGOCE travel to help run the event and to compete.
 
+BAM is discussed in the "BAM 2023" (or whatever year) forum topic of the #offline-events forum channel in the Discord.
+
 ## New Zealand
 
 WIP

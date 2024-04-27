@@ -4,7 +4,7 @@ There are some things that set it apart from Quickbats:
 
 * FT3 all the way through, as opposed to Quickbats' mostly FT2
 * More advertisement on Twitter and other Discord servers
-  * Although we have been dropping the ball on this one lately, ATTOW
+  * Although we have been dropping the ball on this one lately
 * The winner gets a special role until the next Ranbats with a 🏆 icon
 * There's a cool-looking [Top8er](https://www.top8er.com/skullgirls) graphic that gets posted to Twitter. [Example](https://twitter.com/SkullgirlsOCE/status/1641755152112844800)
   * Drip has been the one making the top8er ATTOW

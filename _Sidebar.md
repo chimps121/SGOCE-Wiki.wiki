@@ -7,6 +7,7 @@
   * [[Offline Events]]
 * **Bots and Automation**
   * [[Neffytron]]
+  * [[Death Bot]]
   * [[Webhooks and Automation]]
 * **Utilities and Tech**
   * [[slowtrainroll.in]]

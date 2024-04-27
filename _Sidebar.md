@@ -7,7 +7,7 @@
   * [[Offline Events]]
 * **Bots and Automation**
   * [[Neffytron]]
-  * [[Webhook Bots]]
+  * [[Webhooks and Automation]]
 * **Utilities and Tech**
   * [[slowtrainroll.in]]
   * [[Replay Viewer]]

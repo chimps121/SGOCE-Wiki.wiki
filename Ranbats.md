@@ -7,7 +7,7 @@ There are some things that set it apart from Quickbats:
   * Although we have been dropping the ball on this one lately
 * The winner gets a special role until the next Ranbats with a 🏆 icon
 * There's a cool-looking [Top8er](https://www.top8er.com/skullgirls) graphic that gets posted to Twitter. [Example](https://twitter.com/SkullgirlsOCE/status/1641755152112844800)
-  * Drip has been the one making the top8er ATTOW
+  * Afince has been the one making the top8er ATTOW
 
 Like Quickbats, there's often 15-30 minutes of casual games before the bracket.
 

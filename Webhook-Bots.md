@@ -6,8 +6,6 @@ Webhook that posts to #yt-and-twitch that notifies about new videos on the SGOCE
 
 ![image](https://github.com/chimps121/SGOCE-Wiki/assets/15304925/a704efb3-5e33-4d93-beea-89fec48c11bd)
 
-Web request action config:
-
 * URL: URL of the webhook bot (`https://discordapp.com/api/webhooks/...`)
 * Message: New SGOCE video: (attach New Video In Channel link﻿)
 

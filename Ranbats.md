@@ -17,8 +17,7 @@ Like Quickbats, there's often 15-30 minutes of casual games before the bracket.
   * eg. Skullgirls OCE 2023 - Ranbats Apr
 * URL: `https://challonge.com/sgoceYYYYranbatsmmm`
   * eg. https://challonge.com/sgoce2023ranbatsapr
-* Description: `FT3 all the way through`. 
-  * We could work on making the description a bit more detailed/interesting.
+* Description: `SGOCE's premier netplay monthly tournament! FT3 all the way through. We're going to be running on [Retail/Beta] currently.`. 
 * Almost every other setting default.
 
 ## Discord Pings

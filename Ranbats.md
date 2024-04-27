@@ -73,7 +73,7 @@ event = Skullgirls OCE Ranbats
 region = Oceania
 day = Friday
 netplay = 1
-version = Black Dahlia Patch
+version = Marie Patch
 
 [RANBATS_1080P]
 game_x = 0
@@ -83,5 +83,5 @@ event = Skullgirls OCE Ranbats
 region = Oceania
 day = Friday
 netplay = 1
-version = Black Dahlia Patch
+version = Marie Patch
 ```

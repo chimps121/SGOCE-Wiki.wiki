@@ -9,7 +9,7 @@ Automation that posts to #yt-and-twitch that notifies about new videos on the SG
 
 ## Twitch Bot
 
-Webhook that posts to #yt-and-twitch but it notifies about livestreams rather than vod uploads. It uses an [Integrately](https://integrately.com/) integration. (We are logged into Integrately via the SGOCE google account)
+Automation that posts to #yt-and-twitch but it notifies about livestreams rather than vod uploads. It uses an [Integrately](https://integrately.com/) integration. (We are logged into Integrately via the SGOCE google account)
 
 ![image](https://github.com/chimps121/SGOCE-Wiki/assets/15304925/f70a6fe8-e9f2-4aa4-819d-1d2e9f55a718)
 
